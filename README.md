@@ -1,16 +1,7 @@
-# mazeshop
+<img src=".github/banner.jpg" alt="Mazeshop, its name written into a maze you can solve" width="100%">
 
-A new Flutter project.
+# Mazeshop
 
-## Getting Started
+The Flutter starter app, straight from `flutter create`: a blue bar, a counter and a plus button. A clean place to start a shop from.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Run it with `flutter pub get` and `flutter run`. The maze in the banner has a way out, by the way. Start at the dot.
